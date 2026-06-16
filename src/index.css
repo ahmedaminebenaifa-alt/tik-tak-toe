@@ -1,0 +1,15 @@
+.board-wrapper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3,1fr);
+  gap: 50px;
+  background-color: black;
+}
+
+.square {
+  background-color: white;
+}
+
+h1 {
+  text-align: center;
+}
